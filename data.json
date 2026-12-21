@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:59:41Z",
+  "generated_at": "2026-12-21T03:41:15Z",
   "total_count": 30,
   "projects": [
     {
@@ -7,60 +7,60 @@
       "html_url": "https://github.com/walidboulanouar/freefall",
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "language": "Python",
-      "stargazers_count": 35894,
-      "forks_count": 6110,
+      "stargazers_count": 36523,
+      "forks_count": 6204,
       "pushed_at": "2026-12-18T07:10:27Z",
-      "score": 24.2023
+      "score": 24.2274
     },
     {
       "full_name": "gary23w/f-ck_data_brokers",
       "html_url": "https://github.com/gary23w/f-ck_data_brokers",
       "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
       "language": "Python",
-      "stargazers_count": 10997,
-      "forks_count": 806,
-      "pushed_at": "2026-12-20T13:45:47Z",
-      "score": 22.6521
+      "stargazers_count": 11037,
+      "forks_count": 808,
+      "pushed_at": "2026-12-21T00:36:34Z",
+      "score": 22.657
     },
     {
       "full_name": "HKUDS/Game-Anything",
       "html_url": "https://github.com/HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
       "language": "JavaScript",
-      "stargazers_count": 8675,
-      "forks_count": 834,
+      "stargazers_count": 8719,
+      "forks_count": 837,
       "pushed_at": "2026-12-20T15:57:22Z",
-      "score": 22.432
+      "score": 22.4389
     },
     {
       "full_name": "nexu-io/opengame",
       "html_url": "https://github.com/nexu-io/opengame",
       "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
       "language": "TypeScript",
-      "stargazers_count": 7325,
-      "forks_count": 1107,
-      "pushed_at": "2026-12-20T18:37:33Z",
-      "score": 22.4043
+      "stargazers_count": 7341,
+      "forks_count": 1108,
+      "pushed_at": "2026-12-21T03:38:18Z",
+      "score": 22.407
     },
     {
       "full_name": "saadkamal/opensky",
       "html_url": "https://github.com/saadkamal/opensky",
       "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "language": "JavaScript",
-      "stargazers_count": 6552,
-      "forks_count": 945,
-      "pushed_at": "2026-12-20T19:57:27Z",
-      "score": 22.2138
+      "stargazers_count": 6671,
+      "forks_count": 963,
+      "pushed_at": "2026-12-21T01:31:22Z",
+      "score": 22.2412
     },
     {
       "full_name": "azakhary/humanoit",
       "html_url": "https://github.com/azakhary/humanoit",
       "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
       "language": "JavaScript",
-      "stargazers_count": 5335,
-      "forks_count": 793,
-      "pushed_at": "2026-12-20T20:42:53Z",
-      "score": 21.9208
+      "stargazers_count": 5550,
+      "forks_count": 827,
+      "pushed_at": "2026-12-21T00:18:46Z",
+      "score": 21.9812
     },
     {
       "full_name": "Covex-Code/covex-neuron",
@@ -77,210 +77,200 @@
       "html_url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
       "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
       "language": "JavaScript",
-      "stargazers_count": 8332,
-      "forks_count": 565,
+      "stargazers_count": 8425,
+      "forks_count": 574,
       "pushed_at": "2026-12-19T09:13:59Z",
-      "score": 21.8694
+      "score": 21.8884
     },
     {
       "full_name": "51bodila/all-uncensored-ai",
       "html_url": "https://github.com/51bodila/all-uncensored-ai",
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "language": "Python",
-      "stargazers_count": 8241,
-      "forks_count": 893,
+      "stargazers_count": 8268,
+      "forks_count": 900,
       "pushed_at": "2026-12-18T20:22:39Z",
-      "score": 21.7699
+      "score": 21.7771
     },
     {
       "full_name": "ACE-Music/ACE-Music-V1-Flash",
       "html_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
       "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
       "language": "Python",
-      "stargazers_count": 6227,
-      "forks_count": 323,
-      "pushed_at": "2026-12-20T14:54:12Z",
-      "score": 21.6272
-    },
-    {
-      "full_name": "xikhar/papercraft",
-      "html_url": "https://github.com/xikhar/papercraft",
-      "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
-      "language": "JavaScript",
-      "stargazers_count": 4999,
-      "forks_count": 493,
-      "pushed_at": "2026-12-20T03:04:57Z",
-      "score": 21.6185
+      "stargazers_count": 6487,
+      "forks_count": 331,
+      "pushed_at": "2026-12-21T02:05:23Z",
+      "score": 21.6803
     },
     {
       "full_name": "Misakago/langcore-live2d-studio",
       "html_url": "https://github.com/Misakago/langcore-live2d-studio",
       "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
       "language": "TypeScript",
-      "stargazers_count": 3776,
-      "forks_count": 429,
+      "stargazers_count": 3791,
+      "forks_count": 434,
       "pushed_at": "2026-12-20T17:37:43Z",
-      "score": 21.2686
+      "score": 21.2783
     },
     {
       "full_name": "anshpay/simbox",
       "html_url": "https://github.com/anshpay/simbox",
       "description": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
       "language": "Python",
-      "stargazers_count": 3715,
+      "stargazers_count": 3720,
       "forks_count": 341,
-      "pushed_at": "2026-12-20T20:49:08Z",
-      "score": 21.1378
+      "pushed_at": "2026-12-20T23:39:52Z",
+      "score": 21.1392
     },
     {
       "full_name": "mrnote-ai/MRNote",
       "html_url": "https://github.com/mrnote-ai/MRNote",
       "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
       "language": "TypeScript",
-      "stargazers_count": 3842,
+      "stargazers_count": 3874,
       "forks_count": 269,
       "pushed_at": "2026-12-20T16:28:04Z",
-      "score": 21.0532
-    },
-    {
-      "full_name": "qianyiai/KuroCat",
-      "html_url": "https://github.com/qianyiai/KuroCat",
-      "description": "KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android)",
-      "language": "TypeScript",
-      "stargazers_count": 3561,
-      "forks_count": 447,
-      "pushed_at": "2026-12-19T19:38:33Z",
-      "score": 20.9026
-    },
-    {
-      "full_name": "SirilLM/siri-llm",
-      "html_url": "https://github.com/SirilLM/siri-llm",
-      "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "language": "JavaScript",
-      "stargazers_count": 2384,
-      "forks_count": 287,
-      "pushed_at": "2026-12-20T03:08:52Z",
-      "score": 20.6084
+      "score": 21.0615
     },
     {
       "full_name": "xikhar/pixelcore",
       "html_url": "https://github.com/xikhar/pixelcore",
       "description": "An Agent Skill for making pixel art games and animations",
       "language": "JavaScript",
-      "stargazers_count": 3316,
-      "forks_count": 253,
+      "stargazers_count": 3324,
+      "forks_count": 252,
       "pushed_at": "2026-12-19T17:03:18Z",
-      "score": 20.5476
+      "score": 20.5481
     },
     {
       "full_name": "baidu/Unlimited-SVG",
       "html_url": "https://github.com/baidu/Unlimited-SVG",
       "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
       "language": "Python",
-      "stargazers_count": 5843,
-      "forks_count": 484,
+      "stargazers_count": 5864,
+      "forks_count": 486,
       "pushed_at": "2026-12-16T06:53:11Z",
-      "score": 20.517
+      "score": 20.5226
     },
     {
       "full_name": "Aditya1404Sal/wasmdroid",
       "html_url": "https://github.com/Aditya1404Sal/wasmdroid",
       "description": "📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, and it runs.",
       "language": "JavaScript",
-      "stargazers_count": 2227,
-      "forks_count": 259,
+      "stargazers_count": 2243,
+      "forks_count": 260,
       "pushed_at": "2026-12-20T16:41:39Z",
-      "score": 20.4892
+      "score": 20.4983
     },
     {
       "full_name": "nexu-io/opentv",
       "html_url": "https://github.com/nexu-io/opentv",
       "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
       "language": "TypeScript",
-      "stargazers_count": 1753,
-      "forks_count": 365,
+      "stargazers_count": 1821,
+      "forks_count": 377,
       "pushed_at": "2026-12-20T07:49:56Z",
-      "score": 20.421
+      "score": 20.4751
     },
     {
-      "full_name": "linjiejim/ohmwork",
-      "html_url": "https://github.com/linjiejim/ohmwork",
-      "description": "交互式电子电路学堂：用可以动手拨弄的仿真学电路",
-      "language": "TypeScript",
-      "stargazers_count": 1759,
-      "forks_count": 171,
-      "pushed_at": "2026-12-20T06:56:17Z",
-      "score": 20.0468
+      "full_name": "SirilLM/siri-llm",
+      "html_url": "https://github.com/SirilLM/siri-llm",
+      "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "language": "JavaScript",
+      "stargazers_count": 2407,
+      "forks_count": 289,
+      "pushed_at": "2026-12-20T03:08:52Z",
+      "score": 20.2937
     },
     {
       "full_name": "future-agi/omega",
       "html_url": "https://github.com/future-agi/omega",
       "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
       "language": "TypeScript",
-      "stargazers_count": 2476,
-      "forks_count": 85,
-      "pushed_at": "2026-12-20T20:57:35Z",
-      "score": 20.042
+      "stargazers_count": 2499,
+      "forks_count": 89,
+      "pushed_at": "2026-12-21T03:33:52Z",
+      "score": 20.074
     },
     {
-      "full_name": "BilibiliSponsorBlock/plugin",
-      "html_url": "https://github.com/BilibiliSponsorBlock/plugin",
-      "description": "我将如闪电般空降！",
+      "full_name": "linjiejim/ohmwork",
+      "html_url": "https://github.com/linjiejim/ohmwork",
+      "description": "交互式电子电路学堂：用可以动手拨弄的仿真学电路",
       "language": "TypeScript",
-      "stargazers_count": 1935,
-      "forks_count": 116,
-      "pushed_at": "2026-12-19T09:16:13Z",
-      "score": 19.6216
+      "stargazers_count": 1761,
+      "forks_count": 171,
+      "pushed_at": "2026-12-20T06:56:17Z",
+      "score": 20.048
     },
     {
       "full_name": "anomalyco/tear",
       "html_url": "https://github.com/anomalyco/tear",
       "description": "Deterministic simulation and model-based testing. Verify your code.",
       "language": "TypeScript",
-      "stargazers_count": 2163,
-      "forks_count": 65,
-      "pushed_at": "2026-12-19T14:50:05Z",
-      "score": 19.4467
+      "stargazers_count": 2170,
+      "forks_count": 66,
+      "pushed_at": "2026-12-21T02:59:57Z",
+      "score": 19.7853
     },
     {
-      "full_name": "4lwayz/portwatch-vi",
-      "html_url": "https://github.com/4lwayz/portwatch-vi",
-      "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+      "full_name": "BilibiliSponsorBlock/plugin",
+      "html_url": "https://github.com/BilibiliSponsorBlock/plugin",
+      "description": "我将如闪电般空降！",
+      "language": "TypeScript",
+      "stargazers_count": 1936,
+      "forks_count": 116,
+      "pushed_at": "2026-12-19T09:16:13Z",
+      "score": 19.6221
+    },
+    {
+      "full_name": "chen9965/shift",
+      "html_url": "https://github.com/chen9965/shift",
+      "description": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop.",
       "language": "JavaScript",
-      "stargazers_count": 9244,
-      "forks_count": 306,
-      "pushed_at": "2026-12-11T19:53:09Z",
-      "score": 19.4034
+      "stargazers_count": 1392,
+      "forks_count": 97,
+      "pushed_at": "2026-12-20T10:08:34Z",
+      "score": 19.5317
     },
     {
       "full_name": "51bodila/quant-trading-math",
       "html_url": "https://github.com/51bodila/quant-trading-math",
       "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
       "language": "Python",
-      "stargazers_count": 4115,
+      "stargazers_count": 4117,
       "forks_count": 894,
       "pushed_at": "2026-12-10T17:31:23Z",
-      "score": 18.8864
+      "score": 18.8868
+    },
+    {
+      "full_name": "DeadInternetStudios/unslop-godot",
+      "html_url": "https://github.com/DeadInternetStudios/unslop-godot",
+      "description": "Find broken GDScript and scene connections in Godot 4. Test fixes in a copy of your game with Codex, Claude Code or Cursor",
+      "language": "JavaScript",
+      "stargazers_count": 1350,
+      "forks_count": 22,
+      "pushed_at": "2026-12-20T22:56:15Z",
+      "score": 18.7763
     },
     {
       "full_name": "RitOnchain/awesome-claude-trading",
       "html_url": "https://github.com/RitOnchain/awesome-claude-trading",
       "description": "Curated list of awesome Claude trading resources.",
       "language": "Python",
-      "stargazers_count": 4753,
+      "stargazers_count": 4756,
       "forks_count": 706,
       "pushed_at": "2026-12-09T10:21:23Z",
-      "score": 18.6777
+      "score": 18.6783
     },
     {
       "full_name": "RitOnchain/awesome-free-ai-apis",
       "html_url": "https://github.com/RitOnchain/awesome-free-ai-apis",
       "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
       "language": "Python",
-      "stargazers_count": 3300,
-      "forks_count": 395,
+      "stargazers_count": 3306,
+      "forks_count": 397,
       "pushed_at": "2026-12-10T21:54:21Z",
-      "score": 18.5009
+      "score": 18.2623
     },
     {
       "full_name": "made-in-common/img-auto-parallax",
@@ -297,10 +287,20 @@
       "html_url": "https://github.com/scrolltide/ai-studio-skill",
       "description": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone.",
       "language": "JavaScript",
-      "stargazers_count": 1691,
+      "stargazers_count": 1702,
       "forks_count": 188,
       "pushed_at": "2026-12-03T12:30:00Z",
-      "score": 15.7287
+      "score": 15.7352
+    },
+    {
+      "full_name": "Wangdev0/ebti",
+      "html_url": "https://github.com/Wangdev0/ebti",
+      "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+      "language": "TypeScript",
+      "stargazers_count": 1145,
+      "forks_count": 128,
+      "pushed_at": "2026-12-01T10:49:09Z",
+      "score": 14.7821
     }
   ]
 }
