@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T04:45:39Z",
+  "generated_at": "2026-12-31T13:47:46Z",
   "total_count": 30,
   "projects": [
     {
@@ -7,260 +7,260 @@
       "html_url": "https://github.com/walidboulanouar/freefall",
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "language": "Python",
-      "stargazers_count": 47854,
-      "forks_count": 7812,
+      "stargazers_count": 48093,
+      "forks_count": 7840,
       "pushed_at": "2026-12-30T17:25:09Z",
-      "score": 25.2577
+      "score": 25.2645
     },
     {
       "full_name": "saadkamal/opensky",
       "html_url": "https://github.com/saadkamal/opensky",
       "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "language": "JavaScript",
-      "stargazers_count": 9993,
-      "forks_count": 1507,
+      "stargazers_count": 10081,
+      "forks_count": 1525,
       "pushed_at": "2026-12-31T00:48:45Z",
-      "score": 22.869
+      "score": 22.8837
     },
     {
       "full_name": "azakhary/humanoit",
       "html_url": "https://github.com/azakhary/humanoit",
       "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
       "language": "JavaScript",
-      "stargazers_count": 9109,
-      "forks_count": 1329,
+      "stargazers_count": 9207,
+      "forks_count": 1345,
       "pushed_at": "2026-12-30T21:17:14Z",
-      "score": 22.7136
+      "score": 22.7303
     },
     {
       "full_name": "HKUDS/Game-Anything",
       "html_url": "https://github.com/HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
       "language": "JavaScript",
-      "stargazers_count": 10126,
-      "forks_count": 1012,
+      "stargazers_count": 10167,
+      "forks_count": 1020,
       "pushed_at": "2026-12-30T18:24:24Z",
-      "score": 22.6833
+      "score": 22.6913
     },
     {
       "full_name": "ACE-Music/ACE-Music-V1-Flash",
       "html_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
       "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
       "language": "JavaScript",
-      "stargazers_count": 8656,
-      "forks_count": 505,
-      "pushed_at": "2026-12-31T04:43:45Z",
-      "score": 22.1794
+      "stargazers_count": 8916,
+      "forks_count": 514,
+      "pushed_at": "2026-12-31T08:47:37Z",
+      "score": 22.2178
     },
     {
       "full_name": "51bodila/all-uncensored-ai",
       "html_url": "https://github.com/51bodila/all-uncensored-ai",
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "language": "Python",
-      "stargazers_count": 9907,
-      "forks_count": 1098,
+      "stargazers_count": 9950,
+      "forks_count": 1101,
       "pushed_at": "2026-12-28T07:22:11Z",
-      "score": 22.0572
-    },
-    {
-      "full_name": "Bndrwe/bob",
-      "html_url": "https://github.com/Bndrwe/bob",
-      "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
-      "language": "Python",
-      "stargazers_count": 5278,
-      "forks_count": 504,
-      "pushed_at": "2026-12-30T16:42:03Z",
-      "score": 21.6838
+      "score": 21.7562
     },
     {
       "full_name": "context-dot-dev/blood-browser",
       "html_url": "https://github.com/context-dot-dev/blood-browser",
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "language": "JavaScript",
-      "stargazers_count": 5598,
-      "forks_count": 440,
-      "pushed_at": "2026-12-31T03:14:27Z",
-      "score": 21.6749
+      "stargazers_count": 5749,
+      "forks_count": 457,
+      "pushed_at": "2026-12-31T13:47:44Z",
+      "score": 21.7204
+    },
+    {
+      "full_name": "Bndrwe/bob",
+      "html_url": "https://github.com/Bndrwe/bob",
+      "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
+      "language": "Python",
+      "stargazers_count": 5371,
+      "forks_count": 514,
+      "pushed_at": "2026-12-30T16:42:03Z",
+      "score": 21.711
     },
     {
       "full_name": "future-agi/omega",
       "html_url": "https://github.com/future-agi/omega",
       "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
       "language": "TypeScript",
-      "stargazers_count": 8175,
-      "forks_count": 175,
-      "pushed_at": "2026-12-30T23:52:23Z",
-      "score": 21.5942
+      "stargazers_count": 8365,
+      "forks_count": 181,
+      "pushed_at": "2026-12-31T12:54:43Z",
+      "score": 21.6339
     },
     {
       "full_name": "21ar/open-ui",
       "html_url": "https://github.com/21ar/open-ui",
       "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
       "language": "Python",
-      "stargazers_count": 6728,
-      "forks_count": 754,
+      "stargazers_count": 6834,
+      "forks_count": 759,
       "pushed_at": "2026-12-28T22:38:26Z",
-      "score": 21.4826
+      "score": 21.5015
     },
     {
       "full_name": "Misakago/langcore-live2d-studio",
       "html_url": "https://github.com/Misakago/langcore-live2d-studio",
       "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
       "language": "TypeScript",
-      "stargazers_count": 4296,
-      "forks_count": 501,
-      "pushed_at": "2026-12-31T03:55:15Z",
-      "score": 21.475
+      "stargazers_count": 4306,
+      "forks_count": 503,
+      "pushed_at": "2026-12-31T10:07:49Z",
+      "score": 21.4793
     },
     {
       "full_name": "NVlabs/nanolize",
       "html_url": "https://github.com/NVlabs/nanolize",
       "description": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
       "language": "Python",
-      "stargazers_count": 4666,
-      "forks_count": 381,
+      "stargazers_count": 4713,
+      "forks_count": 383,
       "pushed_at": "2026-12-30T15:52:33Z",
-      "score": 21.421
+      "score": 21.4336
     },
     {
       "full_name": "CMToolbox/WARP.yaml",
       "html_url": "https://github.com/CMToolbox/WARP.yaml",
       "description": "把 Cloudflare WARP 变成可直接导入 mihomo / Clash Meta 与小火箭的订阅链接：单文件 Worker 后端 + 管理面板，支持 AmneziaWG、MASQUE(H2/H3) 与 VPN Gate 住宅落地节点，一键部署到 Cloudflare Workers。",
       "language": "JavaScript",
-      "stargazers_count": 2324,
-      "forks_count": 1222,
-      "pushed_at": "2026-12-30T18:06:28Z",
-      "score": 21.306
+      "stargazers_count": 2382,
+      "forks_count": 1255,
+      "pushed_at": "2026-12-31T10:34:11Z",
+      "score": 21.344
     },
     {
       "full_name": "nexu-io/opentv",
       "html_url": "https://github.com/nexu-io/opentv",
       "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
       "language": "TypeScript",
-      "stargazers_count": 2940,
-      "forks_count": 609,
-      "pushed_at": "2026-12-31T04:40:34Z",
-      "score": 21.1932
+      "stargazers_count": 2965,
+      "forks_count": 611,
+      "pushed_at": "2026-12-31T13:44:37Z",
+      "score": 21.2033
     },
     {
       "full_name": "anshpay/simbox",
       "html_url": "https://github.com/anshpay/simbox",
       "description": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
       "language": "Python",
-      "stargazers_count": 3851,
+      "stargazers_count": 3861,
       "forks_count": 348,
       "pushed_at": "2026-12-30T15:12:50Z",
-      "score": 21.1839
+      "score": 21.1865
     },
     {
       "full_name": "LiteLoaderCC/LiteloaderCC",
       "html_url": "https://github.com/LiteLoaderCC/LiteloaderCC",
       "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
       "language": "JavaScript",
-      "stargazers_count": 3418,
-      "forks_count": 328,
-      "pushed_at": "2026-12-30T15:55:27Z",
-      "score": 21.0351
+      "stargazers_count": 3496,
+      "forks_count": 332,
+      "pushed_at": "2026-12-31T13:04:17Z",
+      "score": 21.0637
     },
     {
       "full_name": "SamG-Coder/ProcThreeTree",
       "html_url": "https://github.com/SamG-Coder/ProcThreeTree",
       "description": null,
       "language": "JavaScript",
-      "stargazers_count": 2279,
-      "forks_count": 315,
+      "stargazers_count": 2296,
+      "forks_count": 320,
       "pushed_at": "2026-12-30T02:46:20Z",
-      "score": 20.282
+      "score": 20.2972
     },
     {
       "full_name": "mirabase/mirabase",
       "html_url": "https://github.com/mirabase/mirabase",
       "description": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
       "language": "TypeScript",
-      "stargazers_count": 2158,
+      "stargazers_count": 2188,
       "forks_count": 153,
-      "pushed_at": "2026-12-31T04:35:31Z",
-      "score": 20.1959
+      "pushed_at": "2026-12-31T13:26:52Z",
+      "score": 20.2097
     },
     {
       "full_name": "anomalyco/tear",
       "html_url": "https://github.com/anomalyco/tear",
       "description": "Deterministic simulation and model-based testing. Verify your code.",
       "language": "TypeScript",
-      "stargazers_count": 2383,
-      "forks_count": 101,
-      "pushed_at": "2026-12-31T03:59:34Z",
-      "score": 20.089
+      "stargazers_count": 2388,
+      "forks_count": 104,
+      "pushed_at": "2026-12-31T13:40:34Z",
+      "score": 20.1056
     },
     {
       "full_name": "Sudhendra/pretrain-index",
       "html_url": "https://github.com/Sudhendra/pretrain-index",
       "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
       "language": "TypeScript",
-      "stargazers_count": 1842,
+      "stargazers_count": 1844,
       "forks_count": 481,
       "pushed_at": "2026-12-28T17:55:13Z",
-      "score": 19.9632
+      "score": 19.9643
     },
     {
       "full_name": "xikhar/pixelcore",
       "html_url": "https://github.com/xikhar/pixelcore",
       "description": "An Agent Skill for making pixel art games and animations",
       "language": "JavaScript",
-      "stargazers_count": 4016,
-      "forks_count": 318,
+      "stargazers_count": 4034,
+      "forks_count": 322,
       "pushed_at": "2026-12-27T01:39:36Z",
-      "score": 19.9326
+      "score": 19.9433
     },
     {
       "full_name": "xuliang2024/lowb",
       "html_url": "https://github.com/xuliang2024/lowb",
       "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
       "language": "TypeScript",
-      "stargazers_count": 1519,
+      "stargazers_count": 1520,
       "forks_count": 181,
-      "pushed_at": "2026-12-30T08:03:30Z",
-      "score": 19.9285
-    },
-    {
-      "full_name": "andrew-babo/gflow4ai",
-      "html_url": "https://github.com/andrew-babo/gflow4ai",
-      "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
-      "language": "TypeScript",
-      "stargazers_count": 2132,
-      "forks_count": 61,
-      "pushed_at": "2026-12-29T10:59:01Z",
-      "score": 19.401
+      "pushed_at": "2026-12-31T08:03:53Z",
+      "score": 19.9291
     },
     {
       "full_name": "BilibiliSponsorBlock/plugin",
       "html_url": "https://github.com/BilibiliSponsorBlock/plugin",
       "description": "我将如闪电般空降！",
       "language": "TypeScript",
-      "stargazers_count": 2199,
-      "forks_count": 123,
+      "stargazers_count": 2208,
+      "forks_count": 124,
       "pushed_at": "2026-12-27T14:27:57Z",
-      "score": 19.1547
+      "score": 19.1628
+    },
+    {
+      "full_name": "andrew-babo/gflow4ai",
+      "html_url": "https://github.com/andrew-babo/gflow4ai",
+      "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "language": "TypeScript",
+      "stargazers_count": 2146,
+      "forks_count": 64,
+      "pushed_at": "2026-12-29T10:59:01Z",
+      "score": 19.1141
     },
     {
       "full_name": "mrnote-ai/MRNote",
       "html_url": "https://github.com/mrnote-ai/MRNote",
       "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
       "language": "TypeScript",
-      "stargazers_count": 4951,
+      "stargazers_count": 4968,
       "forks_count": 281,
       "pushed_at": "2026-12-20T16:28:04Z",
-      "score": 18.4938
+      "score": 18.4972
     },
     {
       "full_name": "SirilLM/siri-llm",
       "html_url": "https://github.com/SirilLM/siri-llm",
       "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
       "language": "JavaScript",
-      "stargazers_count": 2950,
-      "forks_count": 333,
+      "stargazers_count": 2958,
+      "forks_count": 335,
       "pushed_at": "2026-12-20T03:08:52Z",
-      "score": 17.8259
+      "score": 17.8316
     },
     {
       "full_name": "Taichu-AI/ZDTaichu5.1-4B",
@@ -277,30 +277,30 @@
       "html_url": "https://github.com/51bodila/quant-trading-math",
       "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
       "language": "Python",
-      "stargazers_count": 4218,
+      "stargazers_count": 4221,
       "forks_count": 909,
       "pushed_at": "2026-12-10T17:31:23Z",
-      "score": 16.8882
+      "score": 16.889
     },
     {
       "full_name": "RitOnchain/awesome-claude-trading",
       "html_url": "https://github.com/RitOnchain/awesome-claude-trading",
       "description": "Curated list of awesome Claude trading resources.",
       "language": "Python",
-      "stargazers_count": 4883,
-      "forks_count": 718,
+      "stargazers_count": 4884,
+      "forks_count": 717,
       "pushed_at": "2026-12-09T10:21:23Z",
-      "score": 16.7485
+      "score": 16.5852
     },
     {
       "full_name": "RitOnchain/awesome-free-ai-apis",
       "html_url": "https://github.com/RitOnchain/awesome-free-ai-apis",
       "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
       "language": "Python",
-      "stargazers_count": 3508,
+      "stargazers_count": 3511,
       "forks_count": 422,
       "pushed_at": "2026-12-10T21:54:21Z",
-      "score": 16.3209
+      "score": 16.3218
     }
   ]
 }
